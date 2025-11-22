@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flexbox Layout exercise3</title>
+     <!-- link for font-family -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Poppins;
+        }
+
+        header {
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            padding: 20px 10px; 
+            font-size: 1.5rem;
+        }
+
+
+        main {
+            display: flex;
+            flex-direction: column; 
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .content {
+            background-color: #f1c40f;
+            padding: 20px;
+            flex: 1;
+        }
+
+        .sidebar {
+            background-color: #2ecc71;
+            padding: 20px;
+            flex: 1; 
+        }
+
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px 10px; 
+            font-size: 1rem;
+        }
+
+
+        @media (min-width: 600px) and (max-width: 899px) {
+            main {
+                flex-direction: row; 
+            }
+
+            header, footer {
+                padding: 30px 20px; 
+                font-size: 1.75rem;
+            }
+
+            .content, .sidebar {
+                flex: 1;
+            }
+        }
+
+
+        @media (min-width: 900px) {
+            main {
+                flex-direction: row;
+            }
+
+            header, footer {
+                padding: 40px 30px; 
+                font-size: 2rem;
+            }
+
+            .content {
+                flex: 3; 
+            }
+
+            .sidebar {
+                flex: 1; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Responsive Header
+    </header>
+
+    <main>
+        <div class="content">
+            <h2>Main Content</h2>
+        </div>
+        <div class="sidebar">
+            <h2>Sidebar</h2>
+        </div>
+    </main>
+
+    <footer>
+        Footer Section
+    </footer>
+</body>
+</html>
